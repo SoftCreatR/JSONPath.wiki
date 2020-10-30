@@ -2,7 +2,7 @@
 
 Below, you will find a list of queries, which are currently supported by this library. This list has been created, based on the great [comparison list project by Christoph Burgmer](https://cburgmer.github.io/json-path-comparison/).
 
-Other queries might be supported too, but there's no consensus (aka expected result), therefore it is unclear if the results returned are correct, or not. A list of possibly supported queries can be found [here](https://github.com/SoftCreatR/JSONPath/wiki/Possibly-supported-Queries).
+Other queries might be supported too, but there's no consensus (aka expected result), therefore it is unclear if the results returned are correct, or not. A list of possibly supported queries can be found [here](https://github.com/SoftCreatR/JSONPath/wiki/Queries#possibly-supported-queries).
 
 Corresponding unit/functional tests for these specific queries can be found [here](https://github.com/SoftCreatR/JSONPath/blob/main/tests/QueryTest.php).
 
