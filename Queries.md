@@ -8,7 +8,38 @@ Corresponding unit/functional tests for these specific queries can be found [her
 
 <details>
 <summary>Array Slice</summary>
-<br>
+
+##### Table of Contents
+- [Array Slice](#array-slice)
+- [Array Slice On Exact Match](#array-slice-on-exact-match)
+- [Array Slice On Non Overlapping Array](#array-slice-on-non-overlapping-array)
+- [Array Slice On Object](#array-slice-on-object)
+- [Array Slice On Partially Overlapping Array](#array-slice-on-partially-overlapping-array)
+- [Array Slice With Negative Start And End And Range Of -1](#array-slice-with-negative-start-and-end-and-range-of--1)
+- [Array Slice With Negative Start And End And Range Of 0](#array-slice-with-negative-start-and-end-and-range-of-0)
+- [Array Slice With Negative Start And End And Range Of 1](#array-slice-with-negative-start-and-end-and-range-of-1)
+- [Array Slice With Negative Start And Positive End And Range Of -1](#array-slice-with-negative-start-and-positive-end-and-range-of--1)
+- [Array Slice With Negative Start And Positive End And Range Of 0](#array-slice-with-negative-start-and-positive-end-and-range-of-0)
+- [Array Slice With Negative Start And Positive End And Range Of 1](#array-slice-with-negative-start-and-positive-end-and-range-of-1)
+- [Array Slice With Open End](#array-slice-with-open-end)
+- [Array Slice With Open Start](#array-slice-with-open-start)
+- [Array Slice With Open Start And End](#array-slice-with-open-start-and-end)
+- [Array Slice With Open Start And End And Step Empty](#array-slice-with-open-start-and-end-and-step-empty)
+- [Array Slice With Positive Start And Negative End And Range Of -1](#array-slice-with-positive-start-and-negative-end-and-range-of--1)
+- [Array Slice With Positive Start And Negative End And Range Of 0](#array-slice-with-positive-start-and-negative-end-and-range-of-0)
+- [Array Slice With Positive Start And Negative End And Range Of 1](#array-slice-with-positive-start-and-negative-end-and-range-of-1)
+- [Array Slice With Range Of -1](#array-slice-with-range-of--1)
+- [Array Slice With Range Of 0](#array-slice-with-range-of-0)
+- [Array Slice With Range Of 1](#array-slice-with-range-of-1)
+- [Array Slice With Start -1 And Open End](#array-slice-with-start--1-and-open-end)
+- [Array Slice With Start -2 And Open End](#array-slice-with-start--2-and-open-end)
+- [Array Slice With Start Large Negative Number And Open End On Short Array](#array-slice-with-start-large-negative-number-and-open-end-on-short-array)
+- [Array Slice With Step](#array-slice-with-step)
+- [Array Slice With Step 1](#array-slice-with-step-1)
+- [Array Slice With Step And Leading Zeros](#array-slice-with-step-and-leading-zeros)
+- [Array Slice With Step But End Not Aligned](#array-slice-with-step-but-end-not-aligned)
+- [Array Slice With Step Empty](#array-slice-with-step-empty)
+- [Array Slice With Step Only](#array-slice-with-step-only)
 
 # Array Slice
 
@@ -864,7 +895,42 @@ Consensus:
 
 <details>
 <summary>Bracket Notation</summary>
-<br>
+
+##### Table of Contents
+- [Bracket Notation](#bracket-notation)
+- [Bracket Notation After Recursive Descent](#bracket-notation-after-recursive-descent)
+- [Bracket Notation On Object Without Key](#bracket-notation-on-object-without-key)
+- [Bracket Notation With NFC Path On NFD Key](#bracket-notation-with-nfc-path-on-nfd-key)
+- [Bracket Notation With Dot](#bracket-notation-with-dot)
+- [Bracket Notation With Double Quotes](#bracket-notation-with-double-quotes)
+- [Bracket Notation With Empty String](#bracket-notation-with-empty-string)
+- [Bracket Notation With Empty String Doubled Quoted](#bracket-notation-with-empty-string-doubled-quoted)
+- [Bracket Notation With Negative Number On Short Array](#bracket-notation-with-negative-number-on-short-array)
+- [Bracket Notation With Number](#bracket-notation-with-number)
+- [Bracket Notation With Number -1](#bracket-notation-with-number--1)
+- [Bracket Notation With Number -1 On Empty Array](#bracket-notation-with-number--1-on-empty-array)
+- [Bracket Notation With Number 0](#bracket-notation-with-number-0)
+- [Bracket Notation With Number After Dot Notation With Wildcard On Nested Arrays With Different Length](#bracket-notation-with-number-after-dot-notation-with-wildcard-on-nested-arrays-with-different-length)
+- [Bracket Notation With Number On Short Array](#bracket-notation-with-number-on-short-array)
+- [Bracket Notation With Quoted Array Slice Literal](#bracket-notation-with-quoted-array-slice-literal)
+- [Bracket Notation With Quoted Closing Bracket Literal](#bracket-notation-with-quoted-closing-bracket-literal)
+- [Bracket Notation With Quoted Current Object Literal](#bracket-notation-with-quoted-current-object-literal)
+- [Bracket Notation With Quoted Dot Literal](#bracket-notation-with-quoted-dot-literal)
+- [Bracket Notation With Quoted Dot Wildcard](#bracket-notation-with-quoted-dot-wildcard)
+- [Bracket Notation With Quoted Double Quote Literal](#bracket-notation-with-quoted-double-quote-literal)
+- [Bracket Notation With Quoted Number On Object](#bracket-notation-with-quoted-number-on-object)
+- [Bracket Notation With Quoted Root Literal](#bracket-notation-with-quoted-root-literal)
+- [Bracket Notation With Quoted Union Literal](#bracket-notation-with-quoted-union-literal)
+- [Bracket Notation With Quoted Wildcard Literal](#bracket-notation-with-quoted-wildcard-literal)
+- [Bracket Notation With String Including Dot Wildcard](#bracket-notation-with-string-including-dot-wildcard)
+- [Bracket Notation With Wildcard After Array Slice](#bracket-notation-with-wildcard-after-array-slice)
+- [Bracket Notation With Wildcard After Dot Notation After Bracket Notation With Wildcard](#bracket-notation-with-wildcard-after-dot-notation-after-bracket-notation-with-wildcard)
+- [Bracket Notation With Wildcard After Recursive Descent](#bracket-notation-with-wildcard-after-recursive-descent)
+- [Bracket Notation With Wildcard On Array](#bracket-notation-with-wildcard-on-array)
+- [Bracket Notation With Wildcard On Empty Array](#bracket-notation-with-wildcard-on-empty-array)
+- [Bracket Notation With Wildcard On Empty Object](#bracket-notation-with-wildcard-on-empty-object)
+- [Bracket Notation With Wildcard On Null Value Array](#bracket-notation-with-wildcard-on-null-value-array)
+- [Bracket Notation With Wildcard On Object](#bracket-notation-with-wildcard-on-object)
 
 # Bracket Notation
 
@@ -1807,6 +1873,42 @@ Consensus:
 <details>
 <summary>Dot Notation</summary>
 <br>
+
+##### Table of Contents
+- [Dot Notation](#dot-notation)
+- [Dot Notation After Array Slice](#dot-notation-after-array-slice)
+- [Dot Notation After Bracket Notation After Recursive Descent](#dot-notation-after-bracket-notation-after-recursive-descent)
+- [Dot Notation After Bracket Notation With Wildcard](#dot-notation-after-bracket-notation-with-wildcard)
+- [Dot Notation After Bracket Notation With Wildcard On One Matching](#dot-notation-after-bracket-notation-with-wildcard-on-one-matching)
+- [Dot Notation After Bracket Notation With Wildcard On Some Matching](#dot-notation-after-bracket-notation-with-wildcard-on-some-matching)
+- [Dot Notation After Filter Expression](#dot-notation-after-filter-expression)
+- [Dot Notation After Recursive Descent](#dot-notation-after-recursive-descent)
+- [Dot Notation After Recursive Descent After Dot Notation](#dot-notation-after-recursive-descent-after-dot-notation)
+- [Dot Notation After Union](#dot-notation-after-union)
+- [Dot Notation After Union With Keys](#dot-notation-after-union-with-keys)
+- [Dot Notation On Array](#dot-notation-on-array)
+- [Dot Notation On Array Value](#dot-notation-on-array-value)
+- [Dot Notation On Array With Containing Object Matching Key](#dot-notation-on-array-with-containing-object-matching-key)
+- [Dot Notation On Empty Object Value](#dot-notation-on-empty-object-value)
+- [Dot Notation On Null Value](#dot-notation-on-null-value)
+- [Dot Notation On Object Without Key](#dot-notation-on-object-without-key)
+- [Dot Notation With Dash](#dot-notation-with-dash)
+- [Dot Notation With Key Named In](#dot-notation-with-key-named-in)
+- [Dot Notation With Key Named Length](#dot-notation-with-key-named-length)
+- [Dot Notation With Key Named Length On Array](#dot-notation-with-key-named-length-on-array)
+- [Dot Notation With Key Named Null](#dot-notation-with-key-named-null)
+- [Dot Notation With Key Named True](#dot-notation-with-key-named-true)
+- [Dot Notation With Non ASCII Key](#dot-notation-with-non-ascii-key)
+- [Dot Notation With Number On Object](#dot-notation-with-number-on-object)
+- [Dot Notation With Wildcard After Dot Notation After Dot Notation With Wildcard](#dot-notation-with-wildcard-after-dot-notation-after-dot-notation-with-wildcard)
+- [Dot Notation With Wildcard After Dot Notation With Wildcard On Nested Arrays](#dot-notation-with-wildcard-after-dot-notation-with-wildcard-on-nested-arrays)
+- [Dot Notation With Wildcard After Recursive Descent](#dot-notation-with-wildcard-after-recursive-descent)
+- [Dot Notation With Wildcard After Recursive Descent On Null Value Array](#dot-notation-with-wildcard-after-recursive-descent-on-null-value-array)
+- [Dot Notation With Wildcard After Recursive Descent On Scalar](#dot-notation-with-wildcard-after-recursive-descent-on-scalar)
+- [Dot Notation With Wildcard On Array](#dot-notation-with-wildcard-on-array)
+- [Dot Notation With Wildcard On Empty Array](#dot-notation-with-wildcard-on-empty-array)
+- [Dot Notation With Wildcard On Empty Object](#dot-notation-with-wildcard-on-empty-object)
+- [Dot Notation With Wildcard On Object](#dot-notation-with-wildcard-on-object)
 
 # Dot Notation
 
@@ -2836,7 +2938,16 @@ Consensus:
 
 <details>
 <summary>Filter Expression</summary>
-<br>
+
+##### Table of Contents
+- [Filter Expression With Bracket Notation](#filter-expression-with-bracket-notation)
+- [Filter Expression With Bracket Notation And Current Object Literal](#filter-expression-with-bracket-notation-and-current-object-literal)
+- [Filter Expression With Bracket Notation With Number](#filter-expression-with-bracket-notation-with-number)
+- [Filter Expression With Equals On Array Without Match](#filter-expression-with-equals-on-array-without-match)
+- [Filter Expression With Equals String With Current Object Literal](#filter-expression-with-equals-string-with-current-object-literal)
+- [Filter Expression With Equals String With Dot Literal](#filter-expression-with-equals-string-with-dot-literal)
+- [Filter Expression With Equals String With Single Quotes](#filter-expression-with-equals-string-with-single-quotes)
+- [Filter Expression With Subpaths](#filter-expression-with-subpaths)
 
 # Filter Expression With Bracket Notation
 
@@ -3127,7 +3238,12 @@ Consensus:
 
 <details>
 <summary>Root</summary>
-<br>
+
+##### Table of Contents
+- [Root](#root)
+- [Root On Scalar](#root-on-scalar)
+- [Root On Scalar False](#root-on-scalar-false)
+- [Root On Scalar True](#root-on-scalar-true)
 
 # Root
 
@@ -3236,7 +3352,15 @@ Consensus:
 
 <details>
 <summary>Union</summary>
-<br>
+
+##### Table of Contents
+- [Union](#union)
+- [Union With Keys](#union-with-keys)
+- [Union With Keys After Array Slice](#union-with-keys-after-array-slice)
+- [Union With Keys After Bracket Notation](#union-with-keys-after-bracket-notation)
+- [Union With Keys On Object Without Key](#union-with-keys-on-object-without-key)
+- [Union With Numbers In Decreasing Order](#union-with-numbers-in-decreasing-order)
+- [Union With Spaces](#union-with-spaces)
 
 # Union
 
