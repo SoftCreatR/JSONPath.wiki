@@ -6,6 +6,9 @@ Corresponding unit/functional tests for these specific queries can be found [her
 
 ---
 
+<details>
+<summary>Array Slice</summary>
+<br>
 # Array Slice
 
 Test Data:
@@ -856,7 +859,11 @@ Consensus:
     "fifth"
 ]
 ```
+</details>
 
+<details>
+<summary>Bracket Notation</summary>
+<br>
 # Bracket Notation
 
 Test Data:
@@ -1793,7 +1800,11 @@ Consensus:
     }
 ]
 ```
+</details>
 
+<details>
+<summary>Dot Notation</summary>
+<br>
 # Dot Notation
 
 Test Data:
@@ -2818,7 +2829,11 @@ Consensus:
     }
 ]
 ```
+</details>
 
+<details>
+<summary>Filter Expression</summary>
+<br>
 # Filter Expression With Bracket Notation
 
 Test Data:
@@ -3104,7 +3119,11 @@ Consensus:
     }
 ]
 ```
+</details>
 
+<details>
+<summary>Root</summary>
+<br>
 # Root
 
 Test Data:
@@ -3208,7 +3227,11 @@ Consensus:
     true
 ]
 ```
+</details>
 
+<details>
+<summary>Union</summary>
+<br>
 # Union
 
 Test Data:
@@ -3412,3 +3435,4 @@ Consensus:
     "second"
 ]
 ```
+</details>
