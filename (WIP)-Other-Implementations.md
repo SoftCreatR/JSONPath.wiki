@@ -108,6 +108,46 @@ https://github.com/json-path/JsonPath/
 
 https://github.com/codeniko/JsonPathKt
 
+# Objective-C
+
+#### **SMJJSONPath ¹ ³**
+
+https://github.com/javerous/SMJJSONPath
+
+# PHP
+
+#### **remorhaz-jsonpath**
+
+https://github.com/remorhaz/php-json-path/
+
+#### **galbar-jsonpath ²**
+
+https://github.com/Galbar/JsonPath-PHP
+
+#### **goessner-jsonpath ²**
+
+https://code.google.com/archive/p/jsonpath/
+
+# Perl
+
+#### **JSON-Path**
+
+https://metacpan.org/pod/JSON::Path
+
+# Python
+
+#### **jsonpath2**
+
+https://github.com/pacifica/python-jsonpath2
+
+#### **Python JSONPath RW**
+
+https://github.com/kennknowles/python-jsonpath-rw
+
+#### **jsonpath ²**
+
+http://www.ultimate.com/phil/python/#jsonpath
+
 ---
 
 *   ¹ This implementation returns a single value where only one match is possible (instead of an array of a single value).
