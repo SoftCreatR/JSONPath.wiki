@@ -148,6 +148,52 @@ https://github.com/kennknowles/python-jsonpath-rw
 
 http://www.ultimate.com/phil/python/#jsonpath
 
+# Raku
+
+#### **JSON::Path**
+
+https://github.com/jnthn/json-path
+
+# Ruby
+
+#### **jsonpath**
+
+https://github.com/joshbuddy/jsonpath
+
+# Rust
+
+#### **jsonpath_lib**
+
+https://github.com/freestrings/jsonpath
+
+#### **JSONPath for Rust**
+
+https://github.com/greyblake/jsonpath-rs
+
+# Scala
+
+#### **jsonpath**
+
+https://github.com/gatling/jsonpath
+
+# dotNET
+
+#### **Manatee.Json**
+
+https://github.com/gregsdennis/Manatee.Json
+
+#### **JsonPath**
+
+https://github.com/atifaziz/JSONPath
+
+#### **JsonPath.Net**
+
+https://github.com/gregsdennis/json-everything
+
+#### **Json.NET**
+
+https://github.com/gatling/jsonpath
+
 ---
 
 *   ¹ This implementation returns a single value where only one match is possible (instead of an array of a single value).
