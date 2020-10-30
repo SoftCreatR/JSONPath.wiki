@@ -2,7 +2,7 @@ Below, you will find a list of queries, which are currently supported by this li
 
 Other queries might be supported too, but there's no consensus (aka expected result), therefore it is unclear if the results returned are correct, or not.
 
-Corresponding unit/functional tests can be found [here](https://github.com/SoftCreatR/JSONPath/blob/main/tests/QueryTest.php).
+Corresponding unit/functional tests for these specific queries can be found [here](https://github.com/SoftCreatR/JSONPath/blob/main/tests/QueryTest.php).
 
 ---
 
