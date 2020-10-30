@@ -1872,7 +1872,6 @@ Consensus:
 
 <details>
 <summary>Dot Notation</summary>
-<br>
 
 ##### Table of Contents
 - [Dot Notation](#dot-notation)
