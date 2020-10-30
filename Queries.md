@@ -1,3 +1,5 @@
+# Supported Queries
+
 Below, you will find a list of queries, which are currently supported by this library. This list has been created, based on the great [comparison list project by Christoph Burgmer](https://cburgmer.github.io/json-path-comparison/).
 
 Other queries might be supported too, but there's no consensus (aka expected result), therefore it is unclear if the results returned are correct, or not. A list of possibly supported queries can be found [here](https://github.com/SoftCreatR/JSONPath/wiki/Possibly-supported-Queries).
@@ -41,7 +43,7 @@ Corresponding unit/functional tests for these specific queries can be found [her
 - [Array Slice With Step Empty](#array-slice-with-step-empty)
 - [Array Slice With Step Only](#array-slice-with-step-only)
 
-# Array Slice
+## Array Slice
 
 Test Data:
 
@@ -70,7 +72,7 @@ Consensus:
 ]
 ```
 
-# Array Slice On Exact Match
+## Array Slice On Exact Match
 
 Test Data:
 
@@ -102,7 +104,7 @@ Consensus:
 ]
 ```
 
-# Array Slice On Non Overlapping Array
+## Array Slice On Non Overlapping Array
 
 Test Data:
 
@@ -126,7 +128,7 @@ Consensus:
 []
 ```
 
-# Array Slice On Object
+## Array Slice On Object
 
 Test Data:
 
@@ -153,7 +155,7 @@ Consensus:
 []
 ```
 
-# Array Slice On Partially Overlapping Array
+## Array Slice On Partially Overlapping Array
 
 Test Data:
 
@@ -180,7 +182,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Negative Start And End And Range Of -1
+## Array Slice With Negative Start And End And Range Of -1
 
 Test Data:
 
@@ -207,7 +209,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Negative Start And End And Range Of 0
+## Array Slice With Negative Start And End And Range Of 0
 
 Test Data:
 
@@ -234,7 +236,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Negative Start And End And Range Of 1
+## Array Slice With Negative Start And End And Range Of 1
 
 Test Data:
 
@@ -263,7 +265,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Negative Start And Positive End And Range Of -1
+## Array Slice With Negative Start And Positive End And Range Of -1
 
 Test Data:
 
@@ -290,7 +292,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Negative Start And Positive End And Range Of 0
+## Array Slice With Negative Start And Positive End And Range Of 0
 
 Test Data:
 
@@ -317,7 +319,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Negative Start And Positive End And Range Of 1
+## Array Slice With Negative Start And Positive End And Range Of 1
 
 Test Data:
 
@@ -346,7 +348,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Open End
+## Array Slice With Open End
 
 Test Data:
 
@@ -377,7 +379,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Open Start
+## Array Slice With Open Start
 
 Test Data:
 
@@ -406,7 +408,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Open Start And End
+## Array Slice With Open Start And End
 
 Test Data:
 
@@ -432,7 +434,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Open Start And End And Step Empty
+## Array Slice With Open Start And End And Step Empty
 
 Test Data:
 
@@ -458,7 +460,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Positive Start And Negative End And Range Of -1
+## Array Slice With Positive Start And Negative End And Range Of -1
 
 Test Data:
 
@@ -485,7 +487,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Positive Start And Negative End And Range Of 0
+## Array Slice With Positive Start And Negative End And Range Of 0
 
 Test Data:
 
@@ -512,7 +514,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Positive Start And Negative End And Range Of 1
+## Array Slice With Positive Start And Negative End And Range Of 1
 
 Test Data:
 
@@ -541,7 +543,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Range Of -1
+## Array Slice With Range Of -1
 
 Test Data:
 
@@ -566,7 +568,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Range Of 0
+## Array Slice With Range Of 0
 
 Test Data:
 
@@ -589,7 +591,7 @@ Consensus:
 []
 ```
 
-# Array Slice With Range Of 1
+## Array Slice With Range Of 1
 
 Test Data:
 
@@ -614,7 +616,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Start -1 And Open End
+## Array Slice With Start -1 And Open End
 
 Test Data:
 
@@ -640,7 +642,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Start -2 And Open End
+## Array Slice With Start -2 And Open End
 
 Test Data:
 
@@ -667,7 +669,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Start Large Negative Number And Open End On Short Array
+## Array Slice With Start Large Negative Number And Open End On Short Array
 
 Test Data:
 
@@ -695,7 +697,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Step
+## Array Slice With Step
 
 Test Data:
 
@@ -724,7 +726,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Step 1
+## Array Slice With Step 1
 
 Test Data:
 
@@ -754,7 +756,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Step And Leading Zeros
+## Array Slice With Step And Leading Zeros
 
 Test Data:
 
@@ -804,7 +806,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Step But End Not Aligned
+## Array Slice With Step But End Not Aligned
 
 Test Data:
 
@@ -833,7 +835,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Step Empty
+## Array Slice With Step Empty
 
 Test Data:
 
@@ -862,7 +864,7 @@ Consensus:
 ]
 ```
 
-# Array Slice With Step Only
+## Array Slice With Step Only
 
 Test Data:
 
@@ -932,7 +934,7 @@ Consensus:
 - [Bracket Notation With Wildcard On Null Value Array](#bracket-notation-with-wildcard-on-null-value-array)
 - [Bracket Notation With Wildcard On Object](#bracket-notation-with-wildcard-on-object)
 
-# Bracket Notation
+## Bracket Notation
 
 Test Data:
 
@@ -956,7 +958,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation After Recursive Descent
+## Bracket Notation After Recursive Descent
 
 Test Data:
 
@@ -1008,7 +1010,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation On Object Without Key
+## Bracket Notation On Object Without Key
 
 Test Data:
 
@@ -1030,7 +1032,7 @@ Consensus:
 []
 ```
 
-# Bracket Notation With NFC Path On NFD Key
+## Bracket Notation With NFC Path On NFD Key
 
 Test Data:
 
@@ -1052,7 +1054,7 @@ Consensus:
 []
 ```
 
-# Bracket Notation With Dot
+## Bracket Notation With Dot
 
 Test Data:
 
@@ -1083,7 +1085,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Double Quotes
+## Bracket Notation With Double Quotes
 
 Test Data:
 
@@ -1107,7 +1109,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Empty String
+## Bracket Notation With Empty String
 
 Test Data:
 
@@ -1133,7 +1135,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Empty String Doubled Quoted
+## Bracket Notation With Empty String Doubled Quoted
 
 Test Data:
 
@@ -1159,7 +1161,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Negative Number On Short Array
+## Bracket Notation With Negative Number On Short Array
 
 Test Data:
 
@@ -1181,7 +1183,7 @@ Consensus:
 []
 ```
 
-# Bracket Notation With Number
+## Bracket Notation With Number
 
 Test Data:
 
@@ -1209,7 +1211,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Number -1
+## Bracket Notation With Number -1
 
 Test Data:
 
@@ -1235,7 +1237,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Number -1 On Empty Array
+## Bracket Notation With Number -1 On Empty Array
 
 Test Data:
 
@@ -1255,7 +1257,7 @@ Consensus:
 []
 ```
 
-# Bracket Notation With Number 0
+## Bracket Notation With Number 0
 
 Test Data:
 
@@ -1283,7 +1285,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Number After Dot Notation With Wildcard On Nested Arrays With Different Length
+## Bracket Notation With Number After Dot Notation With Wildcard On Nested Arrays With Different Length
 
 Test Data:
 
@@ -1313,7 +1315,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Number On Short Array
+## Bracket Notation With Number On Short Array
 
 Test Data:
 
@@ -1335,7 +1337,7 @@ Consensus:
 []
 ```
 
-# Bracket Notation With Quoted Array Slice Literal
+## Bracket Notation With Quoted Array Slice Literal
 
 Test Data:
 
@@ -1360,7 +1362,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Closing Bracket Literal
+## Bracket Notation With Quoted Closing Bracket Literal
 
 Test Data:
 
@@ -1384,7 +1386,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Current Object Literal
+## Bracket Notation With Quoted Current Object Literal
 
 Test Data:
 
@@ -1409,7 +1411,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Dot Literal
+## Bracket Notation With Quoted Dot Literal
 
 Test Data:
 
@@ -1434,7 +1436,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Dot Wildcard
+## Bracket Notation With Quoted Dot Wildcard
 
 Test Data:
 
@@ -1460,7 +1462,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Double Quote Literal
+## Bracket Notation With Quoted Double Quote Literal
 
 Test Data:
 
@@ -1485,7 +1487,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Number On Object
+## Bracket Notation With Quoted Number On Object
 
 Test Data:
 
@@ -1509,7 +1511,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Root Literal
+## Bracket Notation With Quoted Root Literal
 
 Test Data:
 
@@ -1534,7 +1536,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Union Literal
+## Bracket Notation With Quoted Union Literal
 
 Test Data:
 
@@ -1559,7 +1561,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Quoted Wildcard Literal
+## Bracket Notation With Quoted Wildcard Literal
 
 Test Data:
 
@@ -1584,7 +1586,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With String Including Dot Wildcard
+## Bracket Notation With String Including Dot Wildcard
 
 Test Data:
 
@@ -1610,7 +1612,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Wildcard After Array Slice
+## Bracket Notation With Wildcard After Array Slice
 
 Test Data:
 
@@ -1648,7 +1650,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Wildcard After Dot Notation After Bracket Notation With Wildcard
+## Bracket Notation With Wildcard After Dot Notation After Bracket Notation With Wildcard
 
 Test Data:
 
@@ -1676,7 +1678,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Wildcard After Recursive Descent
+## Bracket Notation With Wildcard After Recursive Descent
 
 Test Data:
 
@@ -1721,7 +1723,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Wildcard On Array
+## Bracket Notation With Wildcard On Array
 
 Test Data:
 
@@ -1761,7 +1763,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Wildcard On Empty Array
+## Bracket Notation With Wildcard On Empty Array
 
 Test Data:
 
@@ -1781,7 +1783,7 @@ Consensus:
 []
 ```
 
-# Bracket Notation With Wildcard On Empty Object
+## Bracket Notation With Wildcard On Empty Object
 
 Test Data:
 
@@ -1801,7 +1803,7 @@ Consensus:
 []
 ```
 
-# Bracket Notation With Wildcard On Null Value Array
+## Bracket Notation With Wildcard On Null Value Array
 
 Test Data:
 
@@ -1829,7 +1831,7 @@ Consensus:
 ]
 ```
 
-# Bracket Notation With Wildcard On Object
+## Bracket Notation With Wildcard On Object
 
 Test Data:
 
@@ -1909,7 +1911,7 @@ Consensus:
 - [Dot Notation With Wildcard On Empty Object](#dot-notation-with-wildcard-on-empty-object)
 - [Dot Notation With Wildcard On Object](#dot-notation-with-wildcard-on-object)
 
-# Dot Notation
+## Dot Notation
 
 Test Data:
 
@@ -1933,7 +1935,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Array Slice
+## Dot Notation After Array Slice
 
 Test Data:
 
@@ -1966,7 +1968,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Bracket Notation After Recursive Descent
+## Dot Notation After Bracket Notation After Recursive Descent
 
 Test Data:
 
@@ -2027,7 +2029,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Bracket Notation With Wildcard
+## Dot Notation After Bracket Notation With Wildcard
 
 Test Data:
 
@@ -2057,7 +2059,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Bracket Notation With Wildcard On One Matching
+## Dot Notation After Bracket Notation With Wildcard On One Matching
 
 Test Data:
 
@@ -2083,7 +2085,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Bracket Notation With Wildcard On Some Matching
+## Dot Notation After Bracket Notation With Wildcard On Some Matching
 
 Test Data:
 
@@ -2112,7 +2114,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Filter Expression
+## Dot Notation After Filter Expression
 
 Test Data:
 
@@ -2143,7 +2145,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Recursive Descent
+## Dot Notation After Recursive Descent
 
 Test Data:
 
@@ -2186,7 +2188,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Recursive Descent After Dot Notation
+## Dot Notation After Recursive Descent After Dot Notation
 
 Test Data:
 
@@ -2247,7 +2249,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Union
+## Dot Notation After Union
 
 Test Data:
 
@@ -2280,7 +2282,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation After Union With Keys
+## Dot Notation After Union With Keys
 
 Test Data:
 
@@ -2314,7 +2316,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation On Array
+## Dot Notation On Array
 
 Test Data:
 
@@ -2337,7 +2339,7 @@ Consensus:
 []
 ```
 
-# Dot Notation On Array Value
+## Dot Notation On Array Value
 
 Test Data:
 
@@ -2367,7 +2369,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation On Array With Containing Object Matching Key
+## Dot Notation On Array With Containing Object Matching Key
 
 Test Data:
 
@@ -2391,7 +2393,7 @@ Consensus:
 []
 ```
 
-# Dot Notation On Empty Object Value
+## Dot Notation On Empty Object Value
 
 Test Data:
 
@@ -2415,7 +2417,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation On Null Value
+## Dot Notation On Null Value
 
 Test Data:
 
@@ -2439,7 +2441,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation On Object Without Key
+## Dot Notation On Object Without Key
 
 Test Data:
 
@@ -2461,7 +2463,7 @@ Consensus:
 []
 ```
 
-# Dot Notation With Dash
+## Dot Notation With Dash
 
 Test Data:
 
@@ -2485,7 +2487,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Key Named In
+## Dot Notation With Key Named In
 
 Test Data:
 
@@ -2509,7 +2511,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Key Named Length
+## Dot Notation With Key Named Length
 
 Test Data:
 
@@ -2533,7 +2535,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Key Named Length On Array
+## Dot Notation With Key Named Length On Array
 
 Test Data:
 
@@ -2557,7 +2559,7 @@ Consensus:
 []
 ```
 
-# Dot Notation With Key Named Null
+## Dot Notation With Key Named Null
 
 Test Data:
 
@@ -2581,7 +2583,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Key Named True
+## Dot Notation With Key Named True
 
 Test Data:
 
@@ -2605,7 +2607,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Non ASCII Key
+## Dot Notation With Non ASCII Key
 
 Test Data:
 
@@ -2629,7 +2631,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Number On Object
+## Dot Notation With Number On Object
 
 Test Data:
 
@@ -2655,7 +2657,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Wildcard After Dot Notation After Dot Notation With Wildcard
+## Dot Notation With Wildcard After Dot Notation After Dot Notation With Wildcard
 
 Test Data:
 
@@ -2683,7 +2685,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Wildcard After Dot Notation With Wildcard On Nested Arrays
+## Dot Notation With Wildcard After Dot Notation With Wildcard On Nested Arrays
 
 Test Data:
 
@@ -2721,7 +2723,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Wildcard After Recursive Descent
+## Dot Notation With Wildcard After Recursive Descent
 
 Test Data:
 
@@ -2766,7 +2768,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Wildcard After Recursive Descent On Null Value Array
+## Dot Notation With Wildcard After Recursive Descent On Null Value Array
 
 Test Data:
 
@@ -2794,7 +2796,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Wildcard After Recursive Descent On Scalar
+## Dot Notation With Wildcard After Recursive Descent On Scalar
 
 Test Data:
 
@@ -2814,7 +2816,7 @@ Consensus:
 []
 ```
 
-# Dot Notation With Wildcard On Array
+## Dot Notation With Wildcard On Array
 
 Test Data:
 
@@ -2854,7 +2856,7 @@ Consensus:
 ]
 ```
 
-# Dot Notation With Wildcard On Empty Array
+## Dot Notation With Wildcard On Empty Array
 
 Test Data:
 
@@ -2874,7 +2876,7 @@ Consensus:
 []
 ```
 
-# Dot Notation With Wildcard On Empty Object
+## Dot Notation With Wildcard On Empty Object
 
 Test Data:
 
@@ -2894,7 +2896,7 @@ Consensus:
 []
 ```
 
-# Dot Notation With Wildcard On Object
+## Dot Notation With Wildcard On Object
 
 Test Data:
 
@@ -2948,7 +2950,7 @@ Consensus:
 - [Filter Expression With Equals String With Single Quotes](#filter-expression-with-equals-string-with-single-quotes)
 - [Filter Expression With Subpaths](#filter-expression-with-subpaths)
 
-# Filter Expression With Bracket Notation
+## Filter Expression With Bracket Notation
 
 Test Data:
 
@@ -3000,7 +3002,7 @@ Consensus:
 ]
 ```
 
-# Filter Expression With Bracket Notation And Current Object Literal
+## Filter Expression With Bracket Notation And Current Object Literal
 
 Test Data:
 
@@ -3040,7 +3042,7 @@ Consensus:
 ]
 ```
 
-# Filter Expression With Bracket Notation With Number
+## Filter Expression With Bracket Notation With Number
 
 Test Data:
 
@@ -3074,7 +3076,7 @@ Consensus:
 ]
 ```
 
-# Filter Expression With Equals On Array Without Match
+## Filter Expression With Equals On Array Without Match
 
 Test Data:
 
@@ -3098,7 +3100,7 @@ Consensus:
 []
 ```
 
-# Filter Expression With Equals String With Current Object Literal
+## Filter Expression With Equals String With Current Object Literal
 
 Test Data:
 
@@ -3132,7 +3134,7 @@ Consensus:
 ]
 ```
 
-# Filter Expression With Equals String With Dot Literal
+## Filter Expression With Equals String With Dot Literal
 
 Test Data:
 
@@ -3166,7 +3168,7 @@ Consensus:
 ]
 ```
 
-# Filter Expression With Equals String With Single Quotes
+## Filter Expression With Equals String With Single Quotes
 
 Test Data:
 
@@ -3197,7 +3199,7 @@ Consensus:
 ]
 ```
 
-# Filter Expression With Subpaths
+## Filter Expression With Subpaths
 
 Test Data:
 
@@ -3244,7 +3246,7 @@ Consensus:
 - [Root On Scalar False](#root-on-scalar-false)
 - [Root On Scalar True](#root-on-scalar-true)
 
-# Root
+## Root
 
 Test Data:
 
@@ -3282,7 +3284,7 @@ Consensus:
 ]
 ```
 
-# Root On Scalar
+## Root On Scalar
 
 Test Data:
 
@@ -3304,7 +3306,7 @@ Consensus:
 ]
 ```
 
-# Root On Scalar False
+## Root On Scalar False
 
 Test Data:
 
@@ -3326,7 +3328,7 @@ Consensus:
 ]
 ```
 
-# Root On Scalar True
+## Root On Scalar True
 
 Test Data:
 
@@ -3361,7 +3363,7 @@ Consensus:
 - [Union With Numbers In Decreasing Order](#union-with-numbers-in-decreasing-order)
 - [Union With Spaces](#union-with-spaces)
 
-# Union
+## Union
 
 Test Data:
 
@@ -3388,7 +3390,7 @@ Consensus:
 ]
 ```
 
-# Union With Keys
+## Union With Keys
 
 Test Data:
 
@@ -3414,7 +3416,7 @@ Consensus:
 ]
 ```
 
-# Union With Keys After Array Slice
+## Union With Keys After Array Slice
 
 Test Data:
 
@@ -3450,7 +3452,7 @@ Consensus:
 ]
 ```
 
-# Union With Keys After Bracket Notation
+## Union With Keys After Bracket Notation
 
 Test Data:
 
@@ -3484,7 +3486,7 @@ Consensus:
 ]
 ```
 
-# Union With Keys On Object Without Key
+## Union With Keys On Object Without Key
 
 Test Data:
 
@@ -3509,7 +3511,7 @@ Consensus:
 ]
 ```
 
-# Union With Numbers In Decreasing Order
+## Union With Numbers In Decreasing Order
 
 Test Data:
 
@@ -3538,7 +3540,7 @@ Consensus:
 ]
 ```
 
-# Union With Spaces
+## Union With Spaces
 
 Test Data:
 
@@ -3581,7 +3583,7 @@ Below, you will find a list of queries, which are possibly supported by this lib
 - [Array Slice With Open Start And End On Object](#array-slice-with-open-start-and-end-on-object)
 - [Array Slice With Step 0](#array-slice-with-step-0)
 
-# Array Slice With Large Number For End And Negative Step
+## Array Slice With Large Number For End And Negative Step
 
 Test Data:
 
@@ -3601,7 +3603,7 @@ Selector:
 $[2:-113667776004:-1]
 ```
 
-# Array Slice With Large Number For Start End Negative Step
+## Array Slice With Large Number For Start End Negative Step
 
 Test Data:
 
@@ -3621,7 +3623,7 @@ Selector:
 $[113667776004:2:-1]
 ```
 
-# Array Slice With Negative Step
+## Array Slice With Negative Step
 
 Test Data:
 
@@ -3641,7 +3643,7 @@ Selector:
 $[3:0:-2]
 ```
 
-# Array Slice With Negative Step On Partially Overlapping Array
+## Array Slice With Negative Step On Partially Overlapping Array
 
 Test Data:
 
@@ -3661,7 +3663,7 @@ Selector:
 $[7:3:-1]
 ```
 
-# Array Slice With Open Start And End On Object
+## Array Slice With Open Start And End On Object
 
 Test Data:
 
@@ -3678,7 +3680,7 @@ Selector:
 $[:]
 ```
 
-# Array Slice With Step 0
+## Array Slice With Step 0
 
 Test Data:
 
@@ -3728,7 +3730,7 @@ $[0:3:0]
 - [Dot Notation With Single Quotes And Dot](#dot-notation-with-single-quotes-and-dot)
 - [Dot Notation Without Root](#dot-notation-without-root)
 
-# Bracket Notation With Empty Path
+## Bracket Notation With Empty Path
 
 Test Data:
 
@@ -3746,7 +3748,7 @@ Selector:
 $[]
 ```
 
-# Bracket Notation With Number On Object
+## Bracket Notation With Number On Object
 
 Test Data:
 
@@ -3762,7 +3764,7 @@ Selector:
 $[0]
 ```
 
-# Bracket Notation With Number On String
+## Bracket Notation With Number On String
 
 Test Data:
 
@@ -3776,7 +3778,7 @@ Selector:
 $[0]
 ```
 
-# Bracket Notation With Quoted Escaped Backslash
+## Bracket Notation With Quoted Escaped Backslash
 
 Test Data:
 
@@ -3792,7 +3794,7 @@ Selector:
 $['\\']
 ```
 
-# Bracket Notation With Quoted Escaped Single Quote
+## Bracket Notation With Quoted Escaped Single Quote
 
 Test Data:
 
@@ -3808,7 +3810,7 @@ Selector:
 $['\'']
 ```
 
-# Bracket Notation With Quoted Special Characters Combined
+## Bracket Notation With Quoted Special Characters Combined
 
 Test Data:
 
@@ -3824,7 +3826,7 @@ Selector:
 $[':@."$,*\'\\']
 ```
 
-# Bracket Notation With Quoted String And Unescaped Single Quote
+## Bracket Notation With Quoted String And Unescaped Single Quote
 
 Test Data:
 
@@ -3840,7 +3842,7 @@ Selector:
 $['single'quote']
 ```
 
-# Bracket Notation With Quoted Wildcard Literal On Object Without Key
+## Bracket Notation With Quoted Wildcard Literal On Object Without Key
 
 Test Data:
 
@@ -3856,7 +3858,7 @@ Selector:
 $['*']
 ```
 
-# Bracket Notation With Two Literals Separated By Dot
+## Bracket Notation With Two Literals Separated By Dot
 
 Test Data:
 
@@ -3880,7 +3882,7 @@ Selector:
 $['two'.'some']
 ```
 
-# Bracket Notation With Two Literals Separated By Dot Without Quotes
+## Bracket Notation With Two Literals Separated By Dot Without Quotes
 
 Test Data:
 
@@ -3903,7 +3905,7 @@ Selector:
 $[two.some]
 ```
 
-# Bracket Notation Without Quotes
+## Bracket Notation Without Quotes
 
 Test Data:
 
@@ -3919,7 +3921,7 @@ Selector:
 $[key]
 ```
 
-# Dot Bracket Notation
+## Dot Bracket Notation
 
 Test Data:
 
@@ -3942,7 +3944,7 @@ Selector:
 $.['key']
 ```
 
-# Dot Bracket Notation With Double Quotes
+## Dot Bracket Notation With Double Quotes
 
 Test Data:
 
@@ -3965,7 +3967,7 @@ Selector:
 $.["key"]
 ```
 
-# Dot Bracket Notation Without Quotes
+## Dot Bracket Notation Without Quotes
 
 Test Data:
 
@@ -3988,7 +3990,7 @@ Selector:
 $.[key]
 ```
 
-# Dot Notation With Double Quotes
+## Dot Notation With Double Quotes
 
 Test Data:
 
@@ -4005,7 +4007,7 @@ Selector:
 $."key"
 ```
 
-# Dot Notation With Double Quotes After Recursive Descent
+## Dot Notation With Double Quotes After Recursive Descent
 
 Test Data:
 
@@ -4040,7 +4042,7 @@ Selector:
 $.."key"
 ```
 
-# Dot Notation With Empty Path
+## Dot Notation With Empty Path
 
 Test Data:
 
@@ -4058,7 +4060,7 @@ Selector:
 $.
 ```
 
-# Dot Notation With Key Root Literal
+## Dot Notation With Key Root Literal
 
 Test Data:
 
@@ -4074,7 +4076,7 @@ Selector:
 $.$
 ```
 
-# Dot Notation With Number
+## Dot Notation With Number
 
 Test Data:
 
@@ -4094,7 +4096,7 @@ Selector:
 $.2
 ```
 
-# Dot Notation With Number -1
+## Dot Notation With Number -1
 
 Test Data:
 
@@ -4114,7 +4116,7 @@ Selector:
 $.-1
 ```
 
-# Dot Notation With Single Quotes
+## Dot Notation With Single Quotes
 
 Test Data:
 
@@ -4131,7 +4133,7 @@ Selector:
 $.'key'
 ```
 
-# Dot Notation With Single Quotes After Recursive Descent
+## Dot Notation With Single Quotes After Recursive Descent
 
 Test Data:
 
@@ -4166,7 +4168,7 @@ Selector:
 $..'key'
 ```
 
-# Dot Notation With Single Quotes And Dot
+## Dot Notation With Single Quotes And Dot
 
 Test Data:
 
@@ -4186,7 +4188,7 @@ Selector:
 $.'some.key'
 ```
 
-# Dot Notation Without Root
+## Dot Notation Without Root
 
 Test Data:
 
@@ -4272,7 +4274,7 @@ key
 - [Filter Expression Without Parens](#filter-expression-without-parens)
 - [Filter Expression Without Value](#filter-expression-without-value)
 
-# Filter Expression After Dot Notation With Wildcard After Recursive Descent
+## Filter Expression After Dot Notation With Wildcard After Recursive Descent
 
 Test Data:
 
@@ -4317,7 +4319,7 @@ Selector:
 $..*[?(@.id>2)]
 ```
 
-# Filter Expression After Recursive Descent
+## Filter Expression After Recursive Descent
 
 Test Data:
 
@@ -4353,7 +4355,7 @@ Selector:
 $..[?(@.id==2)]
 ```
 
-# Filter Expression On Object
+## Filter Expression On Object
 
 Test Data:
 
@@ -4372,7 +4374,7 @@ Selector:
 $[?(@.key)]
 ```
 
-# Filter Expression With Addition
+## Filter Expression With Addition
 
 Test Data:
 
@@ -4402,7 +4404,7 @@ Selector:
 $[?(@.key+50==100)]
 ```
 
-# Filter Expression With Boolean And Operator
+## Filter Expression With Boolean And Operator
 
 Test Data:
 
@@ -4426,7 +4428,7 @@ Selector:
 $[?(@.key>42 && @.key<44)]
 ```
 
-# Filter Expression With Boolean And Operator And Value False
+## Filter Expression With Boolean And Operator And Value False
 
 Test Data:
 
@@ -4474,7 +4476,7 @@ Selector:
 $[?(@.key>0 && false)]
 ```
 
-# Filter Expression With Boolean And Operator And Value True
+## Filter Expression With Boolean And Operator And Value True
 
 Test Data:
 
@@ -4522,7 +4524,7 @@ Selector:
 $[?(@.key>0 && true)]
 ```
 
-# Filter Expression With Boolean Or Operator
+## Filter Expression With Boolean Or Operator
 
 Test Data:
 
@@ -4546,7 +4548,7 @@ Selector:
 $[?(@.key>43 || @.key<43)]
 ```
 
-# Filter Expression With Boolean Or Operator And Value False
+## Filter Expression With Boolean Or Operator And Value False
 
 Test Data:
 
@@ -4594,7 +4596,7 @@ Selector:
 $[?(@.key>0 || false)]
 ```
 
-# Filter Expression With Boolean Or Operator And Value True
+## Filter Expression With Boolean Or Operator And Value True
 
 Test Data:
 
@@ -4642,7 +4644,7 @@ Selector:
 $[?(@.key>0 || true)]
 ```
 
-# Filter Expression With Bracket Notation With -1
+## Filter Expression With Bracket Notation With -1
 
 Test Data:
 
@@ -4671,7 +4673,7 @@ Selector:
 $[?(@[-1]==2)]
 ```
 
-# Filter Expression With Bracket Notation With Number On Object
+## Filter Expression With Bracket Notation With Number On Object
 
 Test Data:
 
@@ -4694,7 +4696,7 @@ Selector:
 $[?(@[1]=='b')]
 ```
 
-# Filter Expression With Current Object
+## Filter Expression With Current Object
 
 Test Data:
 
@@ -4720,7 +4722,7 @@ Selector:
 $[?(@)]
 ```
 
-# Filter Expression With Different Grouped Operators
+## Filter Expression With Different Grouped Operators
 
 Test Data:
 
@@ -4761,7 +4763,7 @@ Selector:
 $[?(@.a && (@.b || @.c))]
 ```
 
-# Filter Expression With Different Ungrouped Operators
+## Filter Expression With Different Ungrouped Operators
 
 Test Data:
 
@@ -4806,7 +4808,7 @@ Selector:
 $[?(@.a && @.b || @.c)]
 ```
 
-# Filter Expression With Division
+## Filter Expression With Division
 
 Test Data:
 
@@ -4836,7 +4838,7 @@ Selector:
 $[?(@.key/10==5)]
 ```
 
-# Filter Expression With Empty Expression
+## Filter Expression With Empty Expression
 
 Test Data:
 
@@ -4857,7 +4859,7 @@ Selector:
 $[?()]
 ```
 
-# Filter Expression With Equals
+## Filter Expression With Equals
 
 Test Data:
 
@@ -4938,7 +4940,7 @@ Selector:
 $[?(@.key==42)]
 ```
 
-# Filter Expression With Equals Array
+## Filter Expression With Equals Array
 
 Test Data:
 
@@ -5004,7 +5006,7 @@ Selector:
 $[?(@.d==["v1","v2"])]
 ```
 
-# Filter Expression With Equals Array For Array Slice With Range 1
+## Filter Expression With Equals Array For Array Slice With Range 1
 
 Test Data:
 
@@ -5033,7 +5035,7 @@ Selector:
 $[?(@[0:1]==[1])]
 ```
 
-# Filter Expression With Equals Array For Dot Notation With Star
+## Filter Expression With Equals Array For Dot Notation With Star
 
 Test Data:
 
@@ -5070,7 +5072,7 @@ Selector:
 $[?(@.*==[1,2])]
 ```
 
-# Filter Expression With Equals Array With Single Quotes
+## Filter Expression With Equals Array With Single Quotes
 
 Test Data:
 
@@ -5136,7 +5138,7 @@ Selector:
 $[?(@.d==['v1','v2'])]
 ```
 
-# Filter Expression With Equals Boolean Expression Value
+## Filter Expression With Equals Boolean Expression Value
 
 Test Data:
 
@@ -5160,7 +5162,7 @@ Selector:
 $[?((@.key<44)==false)]
 ```
 
-# Filter Expression With Equals False
+## Filter Expression With Equals False
 
 Test Data:
 
@@ -5211,7 +5213,7 @@ Selector:
 $[?(@.key==false)]
 ```
 
-# Filter Expression With Equals Null
+## Filter Expression With Equals Null
 
 Test Data:
 
@@ -5262,7 +5264,7 @@ Selector:
 $[?(@.key==null)]
 ```
 
-# Filter Expression With Equals Number For Array Slice With Range 1
+## Filter Expression With Equals Number For Array Slice With Range 1
 
 Test Data:
 
@@ -5291,7 +5293,7 @@ Selector:
 $[?(@[0:1]==1)]
 ```
 
-# Filter Expression With Equals Number For Bracket Notation With Star
+## Filter Expression With Equals Number For Bracket Notation With Star
 
 Test Data:
 
@@ -5328,7 +5330,7 @@ Selector:
 $[?(@[*]==2)]
 ```
 
-# Filter Expression With Equals Number For Dot Notation With Star
+## Filter Expression With Equals Number For Dot Notation With Star
 
 Test Data:
 
@@ -5365,7 +5367,7 @@ Selector:
 $[?(@.*==2)]
 ```
 
-# Filter Expression With Equals Number With Fraction
+## Filter Expression With Equals Number With Fraction
 
 Test Data:
 
@@ -5398,7 +5400,7 @@ Selector:
 $[?(@.key==-0.123e2)]
 ```
 
-# Filter Expression With Equals Number With Leading Zeros
+## Filter Expression With Equals Number With Leading Zeros
 
 Test Data:
 
@@ -5428,7 +5430,7 @@ Selector:
 $[?(@.key==010)]
 ```
 
-# Filter Expression With Equals Object
+## Filter Expression With Equals Object
 
 Test Data:
 
@@ -5487,7 +5489,7 @@ Selector:
 $[?(@.d=={"k":"v"})]
 ```
 
-# Filter Expression With Equals On Array Of Numbers
+## Filter Expression With Equals On Array Of Numbers
 
 Test Data:
 
@@ -5511,7 +5513,7 @@ Selector:
 $[?(@==42)]
 ```
 
-# Filter Expression With Equals On Object
+## Filter Expression With Equals On Object
 
 Test Data:
 
@@ -5553,7 +5555,7 @@ Selector:
 $[?(@.key==42)]
 ```
 
-# Filter Expression With Equals On Object With Key Matching Query
+## Filter Expression With Equals On Object With Key Matching Query
 
 Test Data:
 
@@ -5569,7 +5571,7 @@ Selector:
 $[?(@.id==2)]
 ```
 
-# Filter Expression With Equals String
+## Filter Expression With Equals String
 
 Test Data:
 
@@ -5635,7 +5637,7 @@ Selector:
 $[?(@.key=="value")]
 ```
 
-# Filter Expression With Equals True
+## Filter Expression With Equals True
 
 Test Data:
 
@@ -5686,7 +5688,7 @@ Selector:
 $[?(@.key==true)]
 ```
 
-# Filter Expression With Equals With Root Reference
+## Filter Expression With Equals With Root Reference
 
 Test Data:
 
@@ -5713,7 +5715,7 @@ Selector:
 $.items[?(@.key==$.value)]
 ```
 
-# Filter Expression With Greater Than
+## Filter Expression With Greater Than
 
 Test Data:
 
@@ -5767,7 +5769,7 @@ Selector:
 $[?(@.key>42)]
 ```
 
-# Filter Expression With Greater Than Or Equal
+## Filter Expression With Greater Than Or Equal
 
 Test Data:
 
@@ -5821,7 +5823,7 @@ Selector:
 $[?(@.key>=42)]
 ```
 
-# Filter Expression With In Array Of Values
+## Filter Expression With In Array Of Values
 
 Test Data:
 
@@ -5851,7 +5853,7 @@ Selector:
 $[?(@.d in [2, 3])]
 ```
 
-# Filter Expression With In Current Object
+## Filter Expression With In Current Object
 
 Test Data:
 
@@ -5895,7 +5897,7 @@ Selector:
 $[?(2 in @.d)]
 ```
 
-# Filter Expression With Less Than
+## Filter Expression With Less Than
 
 Test Data:
 
@@ -5949,7 +5951,7 @@ Selector:
 $[?(@.key<42)]
 ```
 
-# Filter Expression With Less Than Or Equal
+## Filter Expression With Less Than Or Equal
 
 Test Data:
 
@@ -6003,7 +6005,7 @@ Selector:
 $[?(@.key<=42)]
 ```
 
-# Filter Expression With Multiplication
+## Filter Expression With Multiplication
 
 Test Data:
 
@@ -6033,7 +6035,7 @@ Selector:
 $[?(@.key*2==100)]
 ```
 
-# Filter Expression With Negation And Equals
+## Filter Expression With Negation And Equals
 
 Test Data:
 
@@ -6087,7 +6089,7 @@ Selector:
 $[?(!(@.key==42))]
 ```
 
-# Filter Expression With Negation And Less Than
+## Filter Expression With Negation And Less Than
 
 Test Data:
 
@@ -6141,7 +6143,7 @@ Selector:
 $[?(!(@.key<42))]
 ```
 
-# Filter Expression With Not Equals
+## Filter Expression With Not Equals
 
 Test Data:
 
@@ -6222,7 +6224,7 @@ Selector:
 $[?(@.key!=42)]
 ```
 
-# Filter Expression With Regular Expression
+## Filter Expression With Regular Expression
 
 Test Data:
 
@@ -6252,7 +6254,7 @@ Selector:
 $[?(@.name=~/hello.*/)]
 ```
 
-# Filter Expression With Set Wise Comparison To Scalar
+## Filter Expression With Set Wise Comparison To Scalar
 
 Test Data:
 
@@ -6279,7 +6281,7 @@ Selector:
 $[?(@[*]>=4)]
 ```
 
-# Filter Expression With Set Wise Comparison To Set
+## Filter Expression With Set Wise Comparison To Set
 
 Test Data:
 
@@ -6313,7 +6315,7 @@ Selector:
 $.x[?(@[*]>=$.y[*])]
 ```
 
-# Filter Expression With Single Equal
+## Filter Expression With Single Equal
 
 Test Data:
 
@@ -6394,7 +6396,7 @@ Selector:
 $[?(@.key=42)]
 ```
 
-# Filter Expression With Subfilter
+## Filter Expression With Subfilter
 
 Test Data:
 
@@ -6442,7 +6444,7 @@ Selector:
 $[?(@.a[?(@.price>10)])]
 ```
 
-# Filter Expression With Subtraction
+## Filter Expression With Subtraction
 
 Test Data:
 
@@ -6472,7 +6474,7 @@ Selector:
 $[?(@.key-50==-100)]
 ```
 
-# Filter Expression With Tautological Comparison
+## Filter Expression With Tautological Comparison
 
 Test Data:
 
@@ -6498,7 +6500,7 @@ Selector:
 $[?(1==1)]
 ```
 
-# Filter Expression With Triple Equal
+## Filter Expression With Triple Equal
 
 Test Data:
 
@@ -6579,7 +6581,7 @@ Selector:
 $[?(@.key===42)]
 ```
 
-# Filter Expression With Value
+## Filter Expression With Value
 
 Test Data:
 
@@ -6630,7 +6632,7 @@ Selector:
 $[?(@.key)]
 ```
 
-# Filter Expression With Value After Dot Notation With Wildcard On Array Of Objects
+## Filter Expression With Value After Dot Notation With Wildcard On Array Of Objects
 
 Test Data:
 
@@ -6651,7 +6653,7 @@ Selector:
 $.*[?(@.key)]
 ```
 
-# Filter Expression With Value After Recursive Descent
+## Filter Expression With Value After Recursive Descent
 
 Test Data:
 
@@ -6687,7 +6689,7 @@ Selector:
 $..[?(@.id)]
 ```
 
-# Filter Expression With Value False
+## Filter Expression With Value False
 
 Test Data:
 
@@ -6713,7 +6715,7 @@ Selector:
 $[?(false)]
 ```
 
-# Filter Expression With Value From Recursive Descent
+## Filter Expression With Value From Recursive Descent
 
 Test Data:
 
@@ -6758,7 +6760,7 @@ Selector:
 $[?(@..child)]
 ```
 
-# Filter Expression With Value Null
+## Filter Expression With Value Null
 
 Test Data:
 
@@ -6784,7 +6786,7 @@ Selector:
 $[?(null)]
 ```
 
-# Filter Expression With Value True
+## Filter Expression With Value True
 
 Test Data:
 
@@ -6810,7 +6812,7 @@ Selector:
 $[?(true)]
 ```
 
-# Filter Expression Without Parens
+## Filter Expression Without Parens
 
 Test Data:
 
@@ -6891,7 +6893,7 @@ Selector:
 $[?@.key==42]
 ```
 
-# Filter Expression Without Value
+## Filter Expression Without Value
 
 Test Data:
 
@@ -6949,7 +6951,7 @@ $[?(!@.key)]
 ##### Table of Contents
 - [Parens Notation](#parens-notation)
 
-# Parens Notation
+## Parens Notation
 
 Test Data:
 
@@ -6975,7 +6977,7 @@ $(key,more)
 - [Recursive Descent](#recursive-descent)
 - [Recursive Descent After Dot Notation](#recursive-descent-after-dot-notation)
 
-# Recursive Descent
+## Recursive Descent
 
 Test Data:
 
@@ -6999,7 +7001,7 @@ Selector:
 $..
 ```
 
-# Recursive Descent After Dot Notation
+## Recursive Descent After Dot Notation
 
 Test Data:
 
@@ -7029,7 +7031,7 @@ $.key..
 ##### Table of Contents
 - [Script Expression](#script-expression)
 
-# Script Expression
+## Script Expression
 
 Test Data:
 
@@ -7061,7 +7063,7 @@ $[(@.length-1)]
 - [Union With Slice And Number](#union-with-slice-and-number)
 - [Union With Wildcard And Number](#union-with-wildcard-and-number)
 
-# Union With Filter
+## Union With Filter
 
 Test Data:
 
@@ -7100,7 +7102,7 @@ Selector:
 $[?(@.key<3),?(@.key>6)]
 ```
 
-# Union With Keys After Dot Notation With Wildcard
+## Union With Keys After Dot Notation With Wildcard
 
 Test Data:
 
@@ -7125,7 +7127,7 @@ Selector:
 $.*['c','d']
 ```
 
-# Union With Keys After Recursive Descent
+## Union With Keys After Recursive Descent
 
 Test Data:
 
@@ -7162,7 +7164,7 @@ Selector:
 $..['c','d']
 ```
 
-# Union With Repeated Matches After Dot Notation With Wildcard
+## Union With Repeated Matches After Dot Notation With Wildcard
 
 Test Data:
 
@@ -7187,7 +7189,7 @@ Selector:
 $.*[0,:5]
 ```
 
-# Union With Slice And Number
+## Union With Slice And Number
 
 Test Data:
 
@@ -7207,7 +7209,7 @@ Selector:
 $[1:3,4]
 ```
 
-# Union With Wildcard And Number
+## Union With Wildcard And Number
 
 Test Data:
 
@@ -7230,7 +7232,7 @@ $[*,1]
 
 # Problematic queries
 
-The following queries are considered problematic, because they may lead to crashes of the PHP process.
+The following queries are considered problematic, because they may crash the PHP process, thus they shouldn't be executed.
 
 <details>
 <summary>Array Slice</summary>
@@ -7242,7 +7244,7 @@ The following queries are considered problematic, because they may lead to crash
 - [Array Slice With Open End And Negative Step](#array-slice-with-open-end-and-negative-step)
 - [Array Slice With Open Start And Negative Step](#array-slice-with-open-start-and-negative-step)
 
-# Array Slice With Large Number For Start
+## Array Slice With Large Number For Start
 
 Test Data:
 
@@ -7262,7 +7264,7 @@ Selector:
 $[-113667776004:2]
 ```
 
-# Array Slice With Negative Step And Start Greater Than End
+## Array Slice With Negative Step And Start Greater Than End
 
 Test Data:
 
@@ -7282,7 +7284,7 @@ Selector:
 $[0:3:-2]
 ```
 
-# Array Slice With Negative Step Only
+## Array Slice With Negative Step Only
 
 Test Data:
 
@@ -7302,7 +7304,7 @@ Selector:
 $[::-2]
 ```
 
-# Array Slice With Open End And Negative Step
+## Array Slice With Open End And Negative Step
 
 Test Data:
 
@@ -7322,7 +7324,7 @@ Selector:
 $[3::-1]
 ```
 
-# Array Slice With Open Start And Negative Step
+## Array Slice With Open Start And Negative Step
 
 Test Data:
 
