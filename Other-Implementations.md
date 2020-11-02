@@ -197,5 +197,7 @@ https://github.com/gatling/jsonpath
 ---
 
 ¹ This implementation returns a single value where only one match is possible (instead of an array of a single value).
+
 ² This implementation returns a specific _not found_ value if a query doesn't result in any matches.
-³ This implementation returns a specific _not found_ value if a query that would regularly return a single match results in no match.
+
+³ This implementation returns a specific _not found_ value if a query that would regularly return a single match result in no match.
